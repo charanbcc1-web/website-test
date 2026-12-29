@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="A tiny website test.">
+  <title>Trying Out How to Make a Website</title>
+  <style>
+    :root { color-scheme: dark; --gold: #d8b45a; }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100svh; margin: 0; display: grid; place-items: center;
+      padding: 24px; background: #090909; color: #f4f0e6;
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      text-align: center;
+    }
+    main { width: min(100%, 620px); animation: appear .8s ease-out both; }
+    .dot {
+      width: 10px; height: 10px; margin: 0 auto 22px; border-radius: 50%;
+      background: var(--gold); box-shadow: 0 0 10px var(--gold), 0 0 24px #d8b45a66;
+      animation: pulse 2.2s ease-in-out infinite;
+    }
+    h1 { margin: 0; color: var(--gold); font-size: clamp(2rem, 8vw, 3.5rem); letter-spacing: -.04em; }
+    p { margin: 14px 0 0; color: #aaa69c; font-size: 1rem; line-height: 1.6; }
+    footer { position: fixed; bottom: 18px; color: #69665f; font-size: .75rem; }
+    @keyframes pulse { 50% { opacity: .45; transform: scale(.78); } }
+    @keyframes appear { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="dot" aria-hidden="true"></div>
+    <h1>It works!</h1>
+    <p>This is a tiny website test.<br>Black, gold, and just a little bit of motion.</p>
+  </main>
+  <footer>tryingouthowtomakeawebsite.com · test page</footer>
+</body>
+</html>
